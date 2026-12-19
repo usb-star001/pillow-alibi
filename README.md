@@ -8,14 +8,14 @@ Entry for [The Pillow's Alibi: One Funny Line](https://make.fun/bounty/u-kiencx-
 
 ## The line
 
-> Don't blame me: at 3:17 a.m. you rehearsed 'traffic was awful' into my case three times, and my drool stain signed your confession.
+> I object: he snoozed the 6:00 alarm 4 times with his face in me, then blamed the witness he drools on every night.
 
-- **Characters:** 131 (limit 160)
-- **Bytes:** 131 (UTF-8)
+- **Characters:** 114 (limit 160)
+- **Bytes:** 114 (UTF-8)
 
 ## Why it fits the brief
 
-The line is spoken by the pillow in first person, defending itself ("Don't blame me") for making its owner late. It carries one concrete specific only a pillow could know — a 3:17 a.m. rehearsal whispered into its case, three times — and lands its reversal in the final clause: the drool stain signs the sleeper's confession, reframing the blame onto the owner who premeditated the excuse. One crisp sentence, immediate clarity, no second joke.
+The line is spoken by the pillow itself, objecting like a defendant in court. The scene is concrete and exact — a 6:00 alarm snoozed 4 times, the owner's face buried in the pillow — and the final clause reverses the blame: the pillow is the witness its owner drools on every night, a grievance only a pillow could hold. One crisp sentence, immediate clarity, no second joke.
 
 ## Run
 
